@@ -1,4 +1,4 @@
-# YouSlide - YouTube Gesture Enhancement Xposed Module / YouTube 手势增强 Xposed 模块
+# YouSlide - YouTube Gesture Enhancement Module / YouTube 手势增强模块
 
 [English](#english) | [中文](#中文)
 
